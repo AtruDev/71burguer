@@ -7,36 +7,35 @@ import Reveal from "./Reveal";
  * Cada card: foto real (16:10) via next/image, nome (Bebas), descrição (Inter)
  * e badge de preço em amarelo (#F5A623).
  *
- * ⚠️ Os PREÇOS não constam no HANDOFF — usando "R$ 00,00" como placeholder.
- *    Substituir pelos valores reais antes do deploy.
+ * Preços de exemplo — ajustar aos valores reais do cliente quando definidos.
  */
 const itens = [
   {
     nome: "71 Clássico",
     descricao:
       "Triple smash de carne bovina, cheddar derretido, alface, tomate e molho especial da casa. O original que virou favorito.",
-    preco: "R$ 00,00",
+    preco: "R$ 32,90",
     img: "/classico.png",
   },
   {
     nome: "71 Bacon Duplo",
     descricao:
       "Tudo que você ama no Clássico mais duas fatias de bacon crocante e cheddar extra generoso. Sem arrependimento.",
-    preco: "R$ 00,00",
+    preco: "R$ 38,90",
     img: "/bacon-duplo.png",
   },
   {
     nome: "71 Frango Cheddar",
     descricao:
       "Filé de frango empanado, cheddar cremoso, maionese temperada e pickles. Leve na carne, pesado no sabor.",
-    preco: "R$ 00,00",
+    preco: "R$ 29,90",
     img: "/frango.png",
   },
   {
     nome: "Combo 71",
     descricao:
       "Burguer à escolha + fritas crocantes + refrigerante gelado. A refeição completa com o melhor custo-benefício de Pituba.",
-    preco: "R$ 00,00",
+    preco: "R$ 42,90",
     img: "/combo.png",
   },
 ];
