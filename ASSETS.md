@@ -39,10 +39,14 @@ O lockup completo é empilhado ("71" sobre "BURGUER"). Na navbar, a ~40 px de
 altura, o "BURGUER" fica pequeno demais para ler — por isso ali entra só o
 "71", que é a parte reconhecível da marca.
 
-As duas foram derivadas de `public/Logo.png` (1587×2245, ~132 KB), a **arte
+As duas foram derivadas de `design/Logo.png` (1587×2245, ~132 KB), a **arte
 original**: um pôster em retrato, sem canal alpha, com o fundo escuro chapado
-no arquivo e muita margem morta em volta. Esse original **não é referenciado
-pelo site** — fica no repositório apenas como fonte.
+no arquivo e muita margem morta em volta.
+
+Ela vive em `design/` — **fora de `public/`** — porque é material de origem: o
+site não a referencia, e qualquer arquivo dentro de `public/` seria publicado e
+servido no deploy sem necessidade. Use `design/` para as próximas artes-fonte
+(PSD, AI, exports em alta) pelo mesmo motivo.
 
 > Para gerar uma nova versão a partir de outra arte: recortar na caixa da arte,
 > remover o fundo (PNG com alpha) e exportar com ~420 px de altura. O fundo do

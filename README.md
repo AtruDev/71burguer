@@ -88,15 +88,16 @@ Twitter Card, com foco em "hambúrguer Pituba Salvador". O domínio canônico
 ## Imagens
 
 As fotos ficam em `public/` e são referenciadas na raiz: `hero-burguer.png`,
-`classico.png`, `bacon-duplo.png`, `frango.png`, `combo.png` e `Logo.png`.
+`classico.png`, `bacon-duplo.png`, `frango.png`, `combo.png`, mais os dois
+arquivos do logo (`logo-71.png` e `logo-71burguer.png`).
 
 `ASSETS.md` documenta cada arquivo: onde aparece, proporção esperada, qual
 componente consome e dicas de enquadramento.
 
 O logo (`components/Logo.tsx`) tem duas variantes: `mark` (só o "71") na Navbar
 e `full` (lockup completo) no Footer. As duas são PNGs com fundo transparente
-derivados da arte original `public/Logo.png`, que fica no repositório só como
-fonte e não é servida na página.
+derivados da arte original, que fica em `design/Logo.png` — **fora de
+`public/`**, já que é material de origem e não precisa ser servido no deploy.
 
 Não existe `public/og.jpg`, então a imagem de compartilhamento é a gerada em
 build por `app/opengraph-image.tsx`.

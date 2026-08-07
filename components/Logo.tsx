@@ -8,7 +8,7 @@ import Image from "next/image";
  * - `full` — lockup completo ("71" sobre "BURGUER"), para o Footer.
  *
  * Ambos são PNG com fundo transparente, derivados da arte original
- * (`public/Logo.png`). As dimensões abaixo são as intrínsecas do arquivo;
+ * (`design/Logo.png`, fora de `public/`). As dimensões abaixo são as do arquivo;
  * o tamanho de exibição vem do `className` (ex.: "h-10 w-auto").
  */
 const VARIANTES = {
