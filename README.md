@@ -90,12 +90,12 @@ Twitter Card, com foco em "hambúrguer Pituba Salvador". O domínio canônico
 As fotos ficam em `public/` e são referenciadas na raiz: `hero-burguer.png`,
 `classico.png`, `bacon-duplo.png`, `frango.png`, `combo.png` e `Logo.png`.
 
-`ASSETS.md` traz o guia de fotos para o cliente (proporções, tamanhos e dicas de
-enquadramento). Atenção: ele foi escrito antes das fotos chegarem e ainda cita
-os nomes planejados (`hero-burger.jpg`, `public/produtos/*.jpg`) — vale
-atualizá-lo para bater com os arquivos que estão no repositório.
+`ASSETS.md` documenta cada arquivo: onde aparece, proporção esperada, qual
+componente consome e dicas de enquadramento.
 
-Se `public/og.jpg` não existir, a imagem de compartilhamento é a gerada por
+Dois pontos vindos de lá: `public/Logo.png` está no repositório mas ainda **não
+é usado** — o logo do site é tipográfico (`components/Logo.tsx`); e não existe
+`public/og.jpg`, então a imagem de compartilhamento é a gerada em build por
 `app/opengraph-image.tsx`.
 
 ## Deploy
