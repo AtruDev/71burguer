@@ -93,10 +93,12 @@ As fotos ficam em `public/` e são referenciadas na raiz: `hero-burguer.png`,
 `ASSETS.md` documenta cada arquivo: onde aparece, proporção esperada, qual
 componente consome e dicas de enquadramento.
 
-Dois pontos vindos de lá: `public/Logo.png` está no repositório mas ainda **não
-é usado** — o logo do site é tipográfico (`components/Logo.tsx`); e não existe
-`public/og.jpg`, então a imagem de compartilhamento é a gerada em build por
-`app/opengraph-image.tsx`.
+O logo (`components/Logo.tsx`) usa `public/logo-71burguer.png` — versão com
+fundo transparente derivada da arte original `public/Logo.png`, que fica no
+repositório só como fonte e não é servida na página.
+
+Não existe `public/og.jpg`, então a imagem de compartilhamento é a gerada em
+build por `app/opengraph-image.tsx`.
 
 ## Deploy
 

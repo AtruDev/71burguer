@@ -12,8 +12,8 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-5 py-10">
         <div className="flex flex-col items-center gap-6 text-center md:flex-row md:justify-between md:text-left">
           <div>
-            <Logo />
-            <p className="mt-2 font-body text-sm text-light/55">
+            <Logo className="mx-auto h-24 w-auto md:mx-0" />
+            <p className="mt-3 font-body text-sm text-light/55">
               {SITE.location}
             </p>
           </div>

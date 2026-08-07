@@ -15,7 +15,7 @@ export default function Navbar() {
           aria-label="71Burguer — voltar ao topo"
           className="rounded transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
         >
-          <Logo />
+          <Logo className="h-11 w-auto" priority />
         </a>
 
         <WhatsAppButton size="sm" ariaLabel="Pedir agora pelo WhatsApp">
